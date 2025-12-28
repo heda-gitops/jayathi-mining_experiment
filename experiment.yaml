@@ -1,0 +1,7 @@
+name: mining_experiment
+procedure:
+  entrypoint: python src/main.py
+claims:
+  - metric: accuracy
+    operator: ">="
+    value: 0.8
